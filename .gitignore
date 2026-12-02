@@ -1,0 +1,14 @@
+## .NET / Visual Studio / Rider
+bin/
+obj/
+publish/
+publish-*/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+TestResults/
+*.trx
+*.coverage
+*.log
