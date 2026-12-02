@@ -3,8 +3,8 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         Title="MediaOrganizerNAS — Organizzatore Foto &amp; Video"
         Icon="pack://application:,,,/Assets/app.ico"
-        Width="1160" Height="850"
-        MinWidth="920" MinHeight="680"
+        Width="1180" Height="880"
+        MinWidth="920" MinHeight="700"
         WindowStartupLocation="CenterScreen"
         Background="{StaticResource BgBaseBrush}">
     <Grid Margin="18">
@@ -242,9 +242,9 @@
         <!-- Anteprima & Log -->
         <Grid Grid.Row="5">
             <Grid.RowDefinitions>
-                <RowDefinition Height="2*"/>
+                <RowDefinition Height="1.7*"/>
                 <RowDefinition Height="10"/>
-                <RowDefinition Height="1*"/>
+                <RowDefinition Height="1*" MinHeight="120"/>
             </Grid.RowDefinitions>
 
             <Border Grid.Row="0" Style="{StaticResource DarkCardStyle}" Padding="0">
@@ -254,7 +254,7 @@
                         <DataGridTextColumn Header="File" Binding="{Binding FileName}" Width="190"/>
                         <DataGridTextColumn Header="Tipo" Binding="{Binding CategoryLabel}" Width="65"/>
                         <DataGridTextColumn Header="Data Scatto" Binding="{Binding CaptureDate, StringFormat=dd/MM/yyyy HH:mm}" Width="125"/>
-                        <DataGridTextColumn Header="Origine" Binding="{Binding CaptureDateSource}" Width="100"/>
+                        <DataGridTextColumn Header="Origine" Binding="{Binding CaptureDateSource}" Width="118"/>
                         <DataGridTemplateColumn Header="Azione" Width="135">
                             <DataGridTemplateColumn.CellTemplate>
                                 <DataTemplate>

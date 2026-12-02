@@ -609,7 +609,12 @@ public partial class MainWindow : Window
 
     private void AppendLog(string line)
     {
-        LogTextBox.AppendText(line + Environment.NewLine);
+        if (LogTextBox.Text.Length > 0)
+        {
+            LogTextBox.AppendText(Environment.NewLine);
+        }
+
+        LogTextBox.AppendText(line);
         LogTextBox.ScrollToEnd();
     }
 
